@@ -1,0 +1,55 @@
+# Private project planning / handoff notes
+handoff.md
+PROJECT_NOTES.md
+Test_Run.ipynb
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.cache.sqlite
+.pytest_cache/
+
+# VS Code local settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated data outputs
+data/raw/**
+data/processed/**
+
+# Keep empty data folder structure
+!data/raw/**/
+!data/raw/**/.gitkeep
+!data/processed/**/
+!data/processed/**/.gitkeep
+
+# Ignore generated logs and run summaries
+logs/**
+
+# But keep log folders and .gitkeep files
+!logs/
+!logs/**/
+!logs/**/.gitkeep
+
+# Mock Datasets
+mock_artifacts/**
+
+# READMEs
+Practical_README.md
+Aesthetic_README.md
+README0.md
+
+# Tests
+test_split_data.py

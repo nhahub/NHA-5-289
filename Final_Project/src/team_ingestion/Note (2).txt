@@ -1,0 +1,1 @@
+تم تعديل سحب الطقس التاريخي (Open-Meteo) ليجلب temperature_2m وrelative_humidity_2m وprecipitation. التوقيت UTC (مع فحص في التحقق)، وتتم إزالة التكرار في timestamp_utc. طقس التوقعات (archived forecast) ما زال درجة الحرارة فقط. فحص النتيجة: 8760 صف، بدون قيم ناقصة أو تكرار.

@@ -1,0 +1,15 @@
+pandas
+requests
+openmeteo-requests
+requests-cache
+retry-requests
+python-dotenv
+pyarrow
+pytest
+prefect
+sqlalchemy
+psycopg2-binary
+azure-storage-blob
+streamlit
+scikit-learn
+PyYAML
